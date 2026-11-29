@@ -1,0 +1,38 @@
+# Raw data
+/data/raw/
+
+# Temporary and pilot datasets
+/data/processed_pilot*/
+/data/processed_building/
+/data/processed_failed*/
+/data/duckdb_temp/
+
+# EDA scripts
+/02_Data_Quality.py
+/02_1_Data_Quality_Visualization.py
+/04_Temporal_EDA.py
+/05_Station_EDA.py
+/06_OD_Flow_EDA.py
+/07_Graph_Hourly_OD_EDA.py
+/08_Event_EDA.py
+
+# Local analysis results
+/outputs/
+/logs/
+/reports/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.duckdb
+*.duckdb.wal
+
+# IDE and credentials
+.vscode/
+.env
+.env.*

@@ -1,0 +1,2 @@
+source_files,records,passengers,raw_bytes,master_parquet_bytes,all_parquet_bytes,master_reduction_pct,elapsed_seconds,observed_dates,eligible_primary_dates
+34,279907464,2145665900,10240312399,212851323,240912367,97.92143721102897,53.34,1035,942
