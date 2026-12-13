@@ -1,0 +1,19 @@
+figure,source
+01_ipf_convergence.png,core_v1 and core_v2 diagnostics
+02_smoothing_sensitivity.png,ipf_pilot/pilot_summary.csv
+03_hourly_jsd.png,core_v2/hourly_scores_B.csv
+04_volume_dependency.png,calibration_v1/hourly_calibrated.csv
+05_calibration_comparison.png,calibration_v1/calibration_diagnostics.csv
+06_model_comparison.png,final metrics and guided metrics
+07_precision_at_k.png,final/metrics_AB_final.csv
+08_recall_at_k.png,final/metrics_AB_final.csv
+09_roc_curve.png,final/channel_scores_final.csv
+10_pr_curve.png,final/channel_scores_final.csv
+11_label_sensitivity.png,error_analysis/label_sensitivity.csv
+12_rank_correlations.png,error_analysis/score_correlations.csv
+13_anomaly_timeline.png,final/channel_scores_final.csv
+14_dominant_channel.png,final/channel_scores_final.csv
+15_nye.png,final OD localization files
+16_concert.png,final OD localization files
+17_low_volume_case.png,final OD localization files
+18_od_contribution_concentration.png,daily_scoring_v1/od_localization_peak_hours.csv
