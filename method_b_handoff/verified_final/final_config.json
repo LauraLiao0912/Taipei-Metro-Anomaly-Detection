@@ -1,0 +1,19 @@
+{
+  "model": "Dual Max",
+  "formula": "max(flow_cal, structure_cal)",
+  "flow": "od_raw_mean + top5",
+  "structure": "hybrid_adj_100 + top3",
+  "calibration": "past-only midrank percentile",
+  "window_days": 112,
+  "min_history_days": 56,
+  "days": 774,
+  "first_date": "2024-06-18",
+  "last_date": "2026-07-31",
+  "listed_events": 41,
+  "tie_break": "date ascending",
+  "selection": "exploratory; not independent test",
+  "event_labels_used_in_scoring": false,
+  "flow_localization_complete": true,
+  "structure_localization_complete": true,
+  "localization_note": "Positive contributing hours only; top ten representative pairs, not exhaustive. Flow residual is relative to historical median; structure residual is relative to IPF expectation."
+}

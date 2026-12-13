@@ -1,0 +1,16 @@
+Standalone Method B verification (integration-time)
+
+Syntax compilation: PASS
+Mathematical self-test: PASS
+10 simulated matrices, dimensions 119 x 108 and 8 historical observations:
+  IPF matrix, iterations, relative error vs original fit: exact equality
+  OD Flow score vs original robust/spatial/log1p: exact equality
+Real primary-hour core_v2 JSD input (existing uploaded CSV):
+  830 daily structural scores vs original table: max abs diff 9.769962616701378e-14
+  Using original stored Flow daily scores, fused ranking: 774 days, zero rank mismatches
+Saved actual 830-day channels, replay CLI:
+  774 days, max final score difference 1.1102230246251565e-16, zero rank mismatches
+  All six models' A/B evaluation metrics: max difference 0.0
+Original full localization outputs: Flow 3870 hourly rows / 38700 OD rows; Structure 2039 hourly rows / 20390 OD rows.
+
+Not verified end-to-end: raw processed Parquet -> matrix cache -> full model -> localization using the new standalone program. Full actual OD matrices are not present in this environment; pyarrow is not installed here. Run the full command in README on the project machine before replacing the original final outputs.
