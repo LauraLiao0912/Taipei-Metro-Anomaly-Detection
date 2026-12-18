@@ -1,0 +1,30 @@
+﻿station_id,station,kind,start,confirmed,sign
+114,輔大,persistent shift,2024-02-27,2024-03-05,1
+89,橋和,persistent shift,2024-04-08,2024-04-12,-1
+11,中原,persistent shift,2024-04-08,2024-04-12,-1
+88,板新,persistent shift,2024-04-08,2024-04-12,-1
+71,新北產業園區,persistent shift,2024-04-08,2024-04-12,-1
+59,幸福,persistent shift,2024-04-08,2024-04-12,-1
+73,新埔民生,persistent shift,2024-04-09,2024-04-15,-1
+5,Y板橋,persistent shift,2024-04-10,2024-04-16,-1
+59,幸福,persistent shift,2024-04-25,2024-05-02,-1
+26,動物園,persistent shift,2024-06-24,2024-06-28,-1
+114,輔大,persistent shift,2024-07-01,2024-07-05,-1
+114,輔大,persistent shift,2024-09-09,2024-09-13,1
+88,板新,new/reopen,2024-12-12,2024-12-12,1
+11,中原,new/reopen,2024-12-12,2024-12-12,1
+89,橋和,new/reopen,2024-12-12,2024-12-12,1
+89,橋和,persistent shift,2025-01-09,2025-01-15,1
+88,板新,persistent shift,2025-01-09,2025-01-15,1
+11,中原,persistent shift,2025-01-09,2025-01-15,1
+114,輔大,persistent shift,2025-01-13,2025-01-17,-1
+114,輔大,persistent shift,2025-02-17,2025-02-21,1
+114,輔大,persistent shift,2025-06-23,2025-06-27,-1
+114,輔大,persistent shift,2025-09-15,2025-09-19,1
+114,輔大,persistent shift,2026-01-12,2026-01-16,-1
+114,輔大,persistent shift,2026-02-25,2026-03-04,1
+26,動物園,persistent shift,2026-06-22,2026-06-26,-1
+114,輔大,persistent shift,2026-06-29,2026-07-03,-1
+119,頂埔,persistent shift,2026-06-30,2026-07-06,1
+61,廣慈/奉天宮,new/reopen,2026-08-30,2026-08-30,1
+114,輔大,persistent shift,2026-09-14,2026-09-18,1
