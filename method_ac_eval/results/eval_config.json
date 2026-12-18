@@ -1,0 +1,13 @@
+{
+  "common_days": 774,
+  "first": "2024-06-18",
+  "last": "2026-07-31",
+  "events": 41,
+  "event_types": {
+    "school calendar": 17,
+    "holiday / long weekend": 17,
+    "christmas": 3,
+    "other (earthquake, expo, concert)": 2,
+    "typhoon": 2
+  }
+}

@@ -1,0 +1,7 @@
+# Baseline A / Method C / evaluation (method_ac_eval/)
+# Python 3.11 recommended (same as the project README); also tested on 3.13.
+numpy>=2.0
+pandas>=2.2
+pyarrow>=16
+scikit-learn>=1.5
+matplotlib>=3.8
